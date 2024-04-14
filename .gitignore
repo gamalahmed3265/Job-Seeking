@@ -15,7 +15,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,3 +25,5 @@ dist-ssr
 *.sw?
 *.env
 /config.env
+config.bat
+node_modules
